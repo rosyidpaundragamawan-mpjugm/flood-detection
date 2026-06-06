@@ -83,8 +83,4 @@ Skrip ini dilengkapi dengan fitur visualisasi mutakhir pada panel peta GEE:
 ## 👥 6. Kolaborasi & Sitasi Peneliti
 
 Repository ini bersifat terbuka (*open-source*) untuk keperluan mitigasi bencana, riset akademis, dan validasi lapangan terkait manajemen bencana hidrometeorologi.
-
-```text
-Sitasi Rekomendasi:
-[Nama Anda/Institusi], 2026. Analisis Genangan Banjir Adaptif Berbasis Sentinel-1 SAR dan Landsat-8 di Kabupaten Aceh Tamiang Menggunakan Google Earth Engine. Repositori GitHub.
-```
+Berteman di Linkedin https://www.linkedin.com/in/rosyid-paundra/
